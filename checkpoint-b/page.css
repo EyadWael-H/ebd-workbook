@@ -1,0 +1,35 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  color: #1a1a1a;
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+h1 {
+  color: #1e3a5f;
+}
+
+#shortlist {
+  background-color: #1e3a5f;
+  color: #ffffff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#list {
+  list-style: none;
+  padding: 0;
+}
+
+.stock-line {
+  padding: 12px;
+  color: #1a1a1a;
+  background-color: #ffffff;
+  margin-bottom: 8px;
+  border-radius: 6px;
+}

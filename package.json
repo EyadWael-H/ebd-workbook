@@ -11,7 +11,8 @@
     "test": "node scripts/test.js",
     "test:watch": "node scripts/test.js --watch",
     "modules": "node scripts/modules.js",
-    "example": "node 07-npm/example.js"
+    "example": "node 07-npm/example.js",
+    "open": "node scripts/open.js"
   },
   "devDependencies": {
     "jsdom": "^30.1.1",
